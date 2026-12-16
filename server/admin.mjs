@@ -1,5 +1,3 @@
-import {readFileSync as readPrompt} from 'node:fs'
-import catalogSeed from './catalog.json' with {type:'json'}
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto'
 import { advise,advisorPrompt,testAdvisorConnection } from './advisor.mjs'
 import { DEFAULT_DATE_FEES, TAIL_COUNTS, requireValue, validDate } from './pricing.mjs'
@@ -45,7 +43,7 @@ function photoType(bytes) {
   return ''
 }
 
-export function createAdmin({ db, env, base, useCatalogSeed=false, notices={mail:false}, wpushHttp }) {
+export function createAdmin({ db, env, base, notices={mail:false}, wpushHttp }) {
   db.exec(`CREATE TABLE IF NOT EXISTS admin_settings (name TEXT PRIMARY KEY, payload TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS vehicle_photos (id TEXT PRIMARY KEY, mime TEXT NOT NULL, image BLOB NOT NULL);`)
   const get = (key, fallback) => {
@@ -72,14 +70,14 @@ export function createAdmin({ db, env, base, useCatalogSeed=false, notices={mail
   }
   const sessions = new Map()
   const attempts = new Map()
-  const stockImages = new Set([...(base.allVehicles || base.vehicles), ...catalogSeed.vehicles].map(v => v.image))
+  const stockImages = new Set((base.allVehicles || base.vehicles).map(v => v.image))
   const template = {
     vehicles: base.allVehicles || base.vehicles,
     routes: base.routes, dates: base.dates
   }
   function catalog() {
     // The old single rate cannot set separate prices for the two distance bands.
-    const raw = get('catalog', useCatalogSeed ? catalogSeed : template)
+    const raw = get('catalog', template)
     const routes = Object.fromEntries(Object.keys(units).map(key => [key,raw.routes[key]]))
     return {vehicles:raw.vehicles, dates:raw.dates, routes, distanceFees:raw.distanceFees ?? {over30:null,over50:null}, dateFees:raw.dateFees ?? DEFAULT_DATE_FEES}
   }
@@ -130,7 +128,7 @@ export function createAdmin({ db, env, base, useCatalogSeed=false, notices={mail
     return { vehicles, routes, dates, distanceFees, dateFees:checkDateFees(data.dateFees) }
   }
   const endpoint = env.ADVISOR_API_URL || 'https://api.openai.com/v1/chat/completions'
-  const advisorDefault = { enabled: Boolean(env.ADVISOR_API_KEY && env.ADVISOR_MODEL), model: env.ADVISOR_MODEL || 'gpt-4o-mini', prompt: readPrompt(new URL('./advisor-prompt.txt',import.meta.url),'utf8').trim() || advisorPrompt, articles: [] }
+  const advisorDefault = { enabled: Boolean(env.ADVISOR_API_KEY && env.ADVISOR_MODEL), model: env.ADVISOR_MODEL || 'gpt-4o-mini', prompt: advisorPrompt, articles: [] }
   function settings() { return get('advisor', advisorDefault) }
   function posterSettings() { return get('wedding-poster', posterDefaults) }
   function posterPublic() {

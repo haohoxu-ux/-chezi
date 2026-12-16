@@ -1,3 +1,4 @@
+import { initializeLocal } from './local-initial.mjs'
 import { resolve } from 'node:path'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { randomBytes } from 'node:crypto'
@@ -37,7 +38,8 @@ export function createApi({pricing,store,mailer,env=process.env,dev=false,wpushH
     catch(error){ if(error.code!=='EEXIST') throw error }
     adminEnv.ADMIN_PASSWORD=readFileSync(path,'utf8').trim()
   }
-  const admin=createAdmin({db:leads.db,env:adminEnv,base,useCatalogSeed:!pricing && !env.PRICING_DIR && !store,notices:{mail:!!delivery},wpushHttp})
+  const admin=createAdmin({db:leads.db,env:adminEnv,base,notices:{mail:!!delivery},wpushHttp})
+  if (!store && !pricing && !env.PRICING_DIR) initializeLocal(leads.db, env)
   const plans=createPlans(leads,admin.notifications.enqueue)
   const posters=createPosters(leads.db,admin.posterSettings)
   const flush=()=>Promise.all([leads.flush(),admin.notifications.flush()]).catch(()=>console.error('咨询队列暂不可用'))

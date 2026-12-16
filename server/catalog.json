@@ -19,7 +19,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/e1d2cf7edb6e72f23971abe79d97b630b00e59d37cf698a92e6c7aecea38b11d.jpg",
+      "image": "/api/vehicle-photo/e1d2cf7edb6e72f23971abe79d97b630b00e59d37cf698a92e6c7aecea38b11d",
       "caption": "奔驰GLC实拍"
     },
     {
@@ -30,7 +30,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/3aee8ac0261eacc546145d75d7bf8aa0f81fad2d820ecfdf7f329b3dd2eb6d90.jpg",
+      "image": "/api/vehicle-photo/3aee8ac0261eacc546145d75d7bf8aa0f81fad2d820ecfdf7f329b3dd2eb6d90",
       "caption": "奔驰E300实拍"
     },
     {
@@ -41,7 +41,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/22f2ec0cf9f458c59721a151a53881a11c12d77dceec42d3fd1692a8ab6dde0f.png",
+      "image": "/api/vehicle-photo/22f2ec0cf9f458c59721a151a53881a11c12d77dceec42d3fd1692a8ab6dde0f",
       "caption": "迎亲现场参考图"
     },
     {
@@ -52,7 +52,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/eb4c0ceb553f9456199bd53002151126347e611f9d2eab0093bcdd5936d54f7f.jpg",
+      "image": "/api/vehicle-photo/eb4c0ceb553f9456199bd53002151126347e611f9d2eab0093bcdd5936d54f7f",
       "caption": "奔驰大G实拍"
     },
     {
@@ -63,7 +63,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/b7f3d5f13b4507ba61f2ac219d555591e32a84ba6630209098aba829cf7deb91.jpg",
+      "image": "/api/vehicle-photo/b7f3d5f13b4507ba61f2ac219d555591e32a84ba6630209098aba829cf7deb91",
       "caption": "红旗车队实拍"
     },
     {
@@ -74,7 +74,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/a747466495325f37d9c094e109ed15255d813df967b91dcaea14193a1c0dd97c.jpg",
+      "image": "/api/vehicle-photo/a747466495325f37d9c094e109ed15255d813df967b91dcaea14193a1c0dd97c",
       "caption": "红旗国礼实拍"
     },
     {
@@ -85,7 +85,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/6da7b0ba9cc0d95b54b5ddbdc63a885cff313623d293a8b065be4ddd9d778481.png",
+      "image": "/api/vehicle-photo/6da7b0ba9cc0d95b54b5ddbdc63a885cff313623d293a8b065be4ddd9d778481",
       "caption": "实拍"
     },
     {
@@ -96,7 +96,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/86e3370bcf930af909991358cf49a1071b47316b93c5eff220e5e03812dbe661.jpg",
+      "image": "/api/vehicle-photo/86e3370bcf930af909991358cf49a1071b47316b93c5eff220e5e03812dbe661",
       "caption": "保时捷实拍"
     },
     {
@@ -107,7 +107,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/7dec3fc8e569efa32b48ee31c8601282792dbcb97f1177c8ac254b547567b244.jpg",
+      "image": "/api/vehicle-photo/7dec3fc8e569efa32b48ee31c8601282792dbcb97f1177c8ac254b547567b244",
       "caption": "奥迪 A6实拍"
     },
     {
@@ -118,7 +118,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/ac339d460b1f592ac51a42f705cf214a9e97fe53286d165df7e097b09b8ba768.jpg",
+      "image": "/api/vehicle-photo/ac339d460b1f592ac51a42f705cf214a9e97fe53286d165df7e097b09b8ba768",
       "caption": "宝马X5实拍"
     },
     {
@@ -129,7 +129,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/3aee8ac0261eacc546145d75d7bf8aa0f81fad2d820ecfdf7f329b3dd2eb6d90.jpg",
+      "image": "/api/vehicle-photo/3aee8ac0261eacc546145d75d7bf8aa0f81fad2d820ecfdf7f329b3dd2eb6d90",
       "caption": "奔驰E300实拍"
     },
     {
@@ -140,7 +140,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/5b714720b44754fc95e63068b5f7ec6c22c1da99fd9452b81913d23125037c7a.jpg",
+      "image": "/api/vehicle-photo/5b714720b44754fc95e63068b5f7ec6c22c1da99fd9452b81913d23125037c7a",
       "caption": "红旗H5实拍"
     },
     {
@@ -151,7 +151,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/a8e04bb7a64d87ec4e3eed302c1bbe334cfe671c48cf379200f3653f4115cb57.png",
+      "image": "/api/vehicle-photo/5b714720b44754fc95e63068b5f7ec6c22c1da99fd9452b81913d23125037c7a",
       "caption": "红旗SH5实拍"
     },
     {
@@ -162,7 +162,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/0a7c43b00be594895535a94b8d678a1ccf047d58cfed22f30535e395bfce1963.jpg",
+      "image": "/api/vehicle-photo/0a7c43b00be594895535a94b8d678a1ccf047d58cfed22f30535e395bfce1963",
       "caption": "宝马5系实拍"
     },
     {
@@ -173,7 +173,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/7dec3fc8e569efa32b48ee31c8601282792dbcb97f1177c8ac254b547567b244.jpg",
+      "image": "/api/vehicle-photo/7dec3fc8e569efa32b48ee31c8601282792dbcb97f1177c8ac254b547567b244",
       "caption": "奥迪A6实拍"
     },
     {
@@ -184,7 +184,7 @@
       "unitPrices": [],
       "status": "已核准",
       "region": "全部",
-      "image": "/assets/catalog/ff266c5d9e74e32224377880101f16c03404a99163be457480b71c4daa10d7ee.jpg",
+      "image": "/api/vehicle-photo/ff266c5d9e74e32224377880101f16c03404a99163be457480b71c4daa10d7ee",
       "caption": "黑色轿车实拍"
     }
   ],

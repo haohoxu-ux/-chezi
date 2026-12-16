@@ -36,4 +36,4 @@ npm run preview
 - **智能体**　同步检查 src/data/marketplace-agents.json、server/agent-prompts 和 server/agent-work.mjs。
 - **交互**　修改对话时检查中文输入法、换行、发送和等待状态。
 - **影像**　保留 public/assets 静态资源、server/catalog.json 车型引用及素材目录原图。
-- **发布**　先运行 npm test 和 npm run build。使用 Node 服务提供页面和 API。秒悟版另见 deploy/meoo/README.md。请勿提交凭据、运行数据库或客户记录。
+- **发布**　先运行 npm test 和 npm run build。使用 Node 服务提供页面和 API。请勿提交凭据、运行数据库或客户记录。

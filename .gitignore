@@ -12,7 +12,3 @@ dist/
 *.pem
 *.key
 admin-password.txt
-verifier.json
-.meoo/
-.meoo-runtime/
-src/supabase/

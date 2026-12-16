@@ -82,7 +82,7 @@ function carReferences(snapshot,db){
   for(const photo of snapshot.photos??[]){
     if(refs.length>=2 || /参考/.test(photo.caption)) continue
     const uploaded=photo.image.match(/^\/api\/vehicle-photo\/([a-f0-9]{64})$/)?.[1]
-    const stock=/^\/assets\/(?:images|catalog)\/[\w.-]+\.(?:jpg|png|webp)$/i.test(photo.image)
+    const stock=/^\/assets\/images\/[\w.-]+\.(?:jpg|png|webp)$/i.test(photo.image)
     let bytes
     if(uploaded){
       const row=db.prepare('SELECT image FROM vehicle_photos WHERE id=?').get(uploaded)
