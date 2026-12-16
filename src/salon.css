@@ -1,0 +1,100 @@
+/* The pair shares one height. Its widths follow the uploaded photographs. */
+.salon.wedding-page{padding-top:116px}
+.salon .wedding-heading{margin-bottom:8px;align-items:center}
+.salon .wedding-heading h1{font-size:clamp(31px,3.2vw,52px)}
+.salon h1 em{color:#91483b}
+.salon .fleet-tools{justify-content:start;margin:24px 0 18px}
+.salon .choice-tabs{background:#eae0d6;gap:2px}
+.salon .choice-tabs button{padding:10px 25px}
+.salon .view-switch{display:none}
+.salon .fleet-layout .vehicle-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.car-pair{display:flex;gap:20px;align-items:stretch}
+.salon .vehicle-card{flex:var(--weight) 1 0;min-width:0;background:#fffcf8;border:0;border-radius:16px;box-shadow:0 7px 26px #55220d0d,0 0 0 1px #4c200d12;animation:arrive .4s both}
+.salon .vehicle-card:only-child{max-width:65%}
+.salon .vehicle-figure{position:relative}
+.salon .vehicle-photo{aspect-ratio:var(--weight);background:#eae0d5;max-height:560px}
+.salon .vehicle-photo:before{display:none}
+.salon .vehicle-photo img{object-fit:contain;transition:filter .35s}
+.salon .vehicle-figure figcaption{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:6px;background:#2117138a;backdrop-filter:blur(12px);border:1px solid #fff3;color:#fffefb;border-radius:30px;padding:6px 10px;max-width:calc(100% - 78px);pointer-events:none}
+.salon .vehicle-photo-zoom{background:#1f110e73;backdrop-filter:blur(10px);border:1px solid #fff5;top:12px;right:12px;width:36px;height:36px}
+.salon .vehicle-body{padding:18px 20px 20px;position:relative}
+.salon .vehicle-body h2{font:550 clamp(21px,1.9vw,31px)/1.25 var(--serif);margin:0 0 10px;color:#3c241c}
+.salon .vehicle-body>small{margin-bottom:4px;color:var(--wine)}
+.salon .vehicle-bottom{gap:6px;flex-wrap:wrap}
+.salon .vehicle-bottom b{font-size:21px;font-variant-numeric:tabular-nums}
+.salon .pick-car{background:#77382e;color:#fff9f1;min-height:40px;border:0;padding:9px 17px;justify-content:center;white-space:normal}
+.salon .pick-car:disabled{background:#ece4d9;color:#695046;opacity:1}
+.salon .picked-card,.salon .spotlight,.salon .vehicle-grid .picked-card:hover{box-shadow:0 0 0 2px #ac5341,0 15px 35px #611c1317}
+.salon .picked-card .pick-car{color:#fff;background:#64322a}
+.salon .fleet-summary{padding:24px 20px;background:#fffdfa;margin-top:24px}
+.salon .fleet-summary h2{margin:-24px -20px 8px;padding:25px 20px;background:linear-gradient(90deg,#331711ee,#401c15b0),url('/assets/images/wedding-film.webp') center 55%/cover;color:#fff1dd;font-size:24px;letter-spacing:.03em}
+.slot-img,.salon .selection-marker{flex:none;width:42px;height:48px;border-radius:8px;object-fit:cover}
+.salon .selection-details{font-size:14px}
+.salon .selection-actions{gap:4px}
+.salon .selection-remove{width:30px;height:30px}
+.salon .summary-note{line-height:1.7}
+.salon .selection-row{padding:16px 0}
+.salon .fleet-summary .btn{margin-top:9px}
+.salon-preview{background:#211917;color:#fff1e4;border-color:#74564b;width:min(94vw,820px);overflow:auto}
+body:has(.salon-preview[open]){overflow:hidden}
+.salon-preview[open]{animation:arrive .28s both}
+.salon-preview::backdrop{background:#170e0ccc;backdrop-filter:blur(9px)}
+.salon-preview figure{position:relative;background:#140e0c}
+.salon-preview img{height:clamp(180px,calc(94dvh - 186px),750px);background:transparent;animation:arrive .25s both}
+.salon-preview figcaption{color:#e6cab9;text-align:center}
+.salon-preview figure button{position:absolute;top:45%;z-index:1;width:42px;height:42px;color:white;background:#190b0a99;border-color:#fff8}
+.salon-preview .prev{left:10px}.salon-preview .next{right:10px}
+.preview-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px}
+.preview-choice strong{font-size:22px;color:#ffd7bc}
+.salon .preview-choice small{color:#edd3c5}
+.salon .preview-choice .btn.dark{background:#f9cbb5;color:#4d261d}
+.salon .preview-choice .btn.dark:hover{background:#ffdccc;color:#4d261d}
+@media(hover:hover){
+  .salon .vehicle-card:hover img{filter:brightness(1.05)}
+  .salon-preview figure button:hover{background:#71362e}
+}
+@media(max-width:1060px) and (min-width:851px){
+  .salon .vehicle-body{padding:13px}
+  .car-pair{gap:14px}
+  .salon .vehicle-bottom{flex-direction:column;align-items:start;gap:9px}
+  .salon .pick-car{width:100%}
+  .salon .fleet-layout{grid-template-columns:minmax(0,1fr) 270px;gap:19px}
+}
+@media(max-width:850px){
+  .salon .mobile-fleet-summary{background:#fffaf5f5;backdrop-filter:blur(14px)}
+  .salon .mobile-fleet-total strong{color:#813629}
+  .salon .fleet-summary{margin-top:0}
+}
+@media(max-width:620px){
+  .salon.wedding-page{padding-top:94px}
+  .salon .wedding-heading{align-items:start;display:grid;grid-template-columns:1fr;gap:8px;position:relative}
+  .salon .wedding-heading>.wedding-link{position:absolute;top:-8px;right:0;padding:6px 10px;font-size:12px}
+  .salon .wedding-heading h1{font-size:clamp(25px,7.35vw,34px);margin-block:16px 10px}
+  .salon .wedding-heading p:last-child{font-size:13px}
+  .salon .fleet-tools{margin-block:16px 14px}
+  .salon .view-switch{display:flex;align-items:center;gap:5px;margin-left:auto;color:#764534;font-size:13px;padding:9px 3px}
+  .salon .fleet-layout .vehicle-grid{gap:17px}
+  .salon .vehicle-card:only-child{max-width:100%}
+  .car-pair{flex-direction:column;gap:17px}
+  .salon .vehicle-card{flex:auto}
+  .salon .vehicle-photo{max-height:57svh}
+  .salon .vehicle-body{padding:12px 16px 14px}
+  .salon .vehicle-grid:not(.compact) .vehicle-body h2{padding-right:112px}
+  .salon .vehicle-grid:not(.compact) .pick-car{position:absolute;right:12px;top:20px;max-width:110px;padding:9px 12px}
+  .salon .vehicle-body h2{font-size:22px;margin-bottom:5px}
+  .salon .pick-car{width:auto}
+  .salon .choice-tabs button{padding-inline:18px}
+  .salon .fleet-layout .vehicle-grid.compact{gap:10px}
+  .compact .car-pair{flex-direction:row;gap:10px}
+  .salon .compact .vehicle-card{flex:1}
+  .salon .compact .vehicle-card:only-child{max-width:49%}
+  .salon .compact .vehicle-photo{aspect-ratio:3/4}
+  .salon .compact .vehicle-figure figcaption{position:static;background:none;color:#835f4c;max-width:none;font-size:10px;padding:7px 10px 0}
+  .compact figcaption svg{display:none}
+  .salon .compact .vehicle-body{padding:10px}
+  .salon .compact .vehicle-body h2,.salon .compact .vehicle-bottom b{font-size:17px}
+  .salon .compact .pick-car{width:100%;padding:5px;min-height:36px;font-size:12px}
+  .salon .compact .vehicle-photo-zoom{width:28px;height:28px;top:6px;right:6px}
+  .salon .fleet-size-options{gap:5px}
+  .salon .fleet-size-options strong{font-size:13px}
+}

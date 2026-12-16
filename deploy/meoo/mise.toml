@@ -1,0 +1,19 @@
+[tools]
+node = "24.14.0"
+
+[tasks.install]
+run = "npm ci --include=dev --no-audit --no-fund"
+
+[tasks.dev]
+run = "npm run build && node server/start.mjs 3015 0.0.0.0"
+
+[tasks.build]
+run = "npm run build"
+
+[tasks.start]
+run = "node server/start.mjs 9000 0.0.0.0"
+
+[meoo.deploy]
+mode = "server"
+port = 9000
+

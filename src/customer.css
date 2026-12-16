@@ -1,0 +1,81 @@
+/* Public navigation and booking pages */
+#main>:is(#story,#design,#fleet,#culture){scroll-margin-top:80px}
+@media(max-width:940px){#main>:is(#story,#design,#fleet,#culture){scroll-margin-top:70px}}
+.site-header .desktop-nav a{font-size:14px;letter-spacing:.08em;opacity:.9;transition:color .25s}
+.desktop-nav a::after{content:"";position:absolute;left:50%;translate:-50% 0;bottom:17px;width:24px;height:2px;transform:scaleX(0);background:#bd7368;transition:transform .28s}
+.desktop-nav a:is(.selected,:hover)::after{transform:scaleX(1)}
+.glass .desktop-nav a::after{background:#ffccb5}
+.site-header.glass{border-bottom-color:#fff2e51f;text-shadow:0 2px 10px #36191777}
+.nav-extra{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;letter-spacing:.09em;white-space:nowrap}
+.nav-extra.saved{border:1px solid #a984736e;padding:9px 16px;border-radius:32px}
+.glass .nav-extra.saved{border-color:#ffebda77}
+.nav-extra.saved:hover{background:#d9a18b33}
+@media(min-width:980px){
+  .site-header .header-inner{display:grid;grid-template-columns:1fr auto 1fr}
+  .header-inner .nav-extra{justify-self:end}
+  .header-inner .brand{justify-self:start}
+}
+@media(max-width:979px){.nav-extra{display:none}}
+@media(max-width:700px){
+  .site-header .menu-btn{width:42px;height:42px;align-items:center;justify-content:center;border:1px solid #ad8c7655;border-radius:50%}
+  .site-header.glass .menu-btn{border-color:#ffeee465;background:#23131021}
+  .nav-extra.saved{display:flex;margin-left:auto;padding:7px 10px;font-size:12px}
+  .mobile-nav{animation:arrive .25s both;box-shadow:0 16px 36px #401c171a}
+  .mobile-nav a{padding-block:17px}
+  .footer-top>div{font-size:12px}
+}
+@media(max-width:360px){.nav-extra.saved{padding:6px;font-size:11px}.nav-extra.saved svg{display:none}}
+.footer{background:#2b1917;color:#f5ddcb}
+.footer-bottom{color:#dec6b8}
+.footer-top a:hover{color:#f3b8a7}
+.wedding-page{--wine:#8d392e;--line:#e5d5c8;--muted:#75645c;color:#39251f}
+body:has(.wedding-page){background:radial-gradient(ellipse at 92% 0%,#f2dacf77,transparent 38rem),#f9f5ef}
+.wedding-heading h1{font-size:clamp(33px,3.6vw,62px);letter-spacing:.01em;margin:12px 0}
+.wedding-heading .wedding-kicker{display:flex;align-items:center;gap:12px;font-weight:600}
+.wedding-kicker::before{content:"";width:28px;height:1px;background:#b17260}
+.wedding-heading>div>p:last-child{font-size:15px}
+.wedding-heading>.wedding-link{white-space:nowrap;padding:11px 18px;border:1px solid #c99a845e;border-radius:32px;font-size:13px;background:#fff9f2a1}
+.wedding-page :is(.vehicle-card,.wedding-panel,.chat-panel,.advisor-aside){border-radius:17px;background:#fffdf9;box-shadow:0 10px 34px #5c321908}
+.wedding-page :is(.vehicle-card,.choice-tabs button,.pick-car,.chat-options button,.wedding-link,.quick-sizes button,.chat-compose button){transition:transform .22s,background .25s,box-shadow .22s,border-color .25s}
+.wedding-page .btn.dark,.wedding-page .chat-compose button,.choice-tabs button[aria-pressed=true],.fleet-size-options button[aria-pressed=true]{background:#71362e;color:#fff4e8;border-color:#71362e}
+.wedding-page .btn{border-radius:32px;font-size:14px}
+.wedding-page .btn:disabled{transform:none}
+.wedding-page .fleet-summary{background:linear-gradient(155deg,#f9e8db,transparent 42%),#fffcf7;box-shadow:0 13px 40px #7534190d}
+.wedding-page .selection-marker{background:#f3e0d5;color:#733229}
+.wedding-page .vehicle-card{display:flex;flex-direction:column}
+.wedding-page .vehicle-body{display:flex;flex-direction:column;flex:1}
+.wedding-page .vehicle-bottom{margin-top:auto}
+.wedding-page .pick-car,.chat-options button{border-radius:25px;min-height:38px;background:#fff5ed;border-color:#e4cabc}
+.wedding-page .picked-card,.wedding-page .spotlight{border-color:#be715b;box-shadow:0 0 0 2px #bf745230}
+.picked-card .pick-car:disabled{background:#864639;color:white;opacity:1}
+.vehicle-photo,.showroom-photo{isolation:isolate;overflow:hidden;background:#e7dbce}
+.vehicle-photo::before,.showroom-photo::before{content:"";position:absolute;inset:-18px;background:var(--photo) center/cover;filter:blur(15px);opacity:.32;z-index:-1}
+.wedding-page .vehicle-photo img{object-fit:contain}
+.vehicle-photo-zoom{transition:transform .24s}
+.vehicle-card .vehicle-body h2{letter-spacing:0;margin-bottom:16px;overflow-wrap:anywhere}
+.wedding-page :is(.chat-panel,.trip-panel,.plan-contact){border-top:3px solid #cf9480}
+.wedding-page .bubble{animation:arrive .3s both;border-radius:18px}
+.wedding-page .bubble.advisor{background:#f6eee6;border-bottom-left-radius:4px}
+.wedding-page .bubble.user{background:#743c34;color:#fff6ea;border-bottom-right-radius:4px}
+.wedding-page .advisor-hint{line-height:1.7}
+.wedding-page :is(.trip-fields,.lead-form,.chat-compose) :is(textarea,input:not([type=checkbox])){border-radius:11px;padding:13px;border-color:#ded0c4;background:#fffcf7}
+.wedding-page :is(.trip-fields,.lead-form,.chat-compose) :is(textarea,input):focus{outline:none;border-color:#b16c5e;box-shadow:0 0 0 3px #dfb8a647}
+.wedding-page .chat-compose button{width:44px;height:44px;flex:none}
+@media(hover:hover){
+  .vehicle-grid .vehicle-card:hover{transform:translateY(-3px);border-color:#c48770;box-shadow:0 12px 30px #78432d1a}
+  .vehicle-photo:hover .vehicle-photo-zoom{transform:scale(1.1)}
+  .wedding-heading>.wedding-link:hover,.wedding-page :is(.chat-options button,.pick-car,.chat-compose button,.btn.dark):not(:disabled):hover{background:#592c26;color:#fff8f1}
+}
+@media(max-width:600px){
+  .wedding-heading>div>p:last-child{font-size:14px}
+  .wedding-heading>.wedding-link{padding:8px 14px}
+  .vehicle-bottom .pick-car{width:100%;justify-content:center}
+  .wedding-page .vehicle-card{border-radius:12px}
+  .wedding-page .vehicle-body h2{font-size:18px}
+  .wedding-page .mobile-fleet-actions .btn{font-size:12px}
+  .wedding-page .chat-options{gap:6px}
+  .wedding-page .chat-options button{padding:8px 11px}
+  .wedding-page .trip-fields{grid-template-columns:minmax(0,1fr)}
+  .wedding-page .trip-fields>label{min-width:0}
+  .wedding-page .trip-fields input[type=date]{display:block;min-height:48px}
+}

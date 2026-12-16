@@ -1,0 +1,93 @@
+.desk-cab {align-items:start;--tone:rgb(var(--dial));--tint:rgba(var(--dial),.09)}
+.desk-cab .motor-side {position:sticky;top:22px}
+.desk-cab .motor-console {min-height:520px;background:linear-gradient(135deg,rgba(var(--dial),.035),transparent 44%),#12151bf5}
+.desk-cab .motor-tabs button[aria-pressed=true],.desk-cab .motor-tabs button:hover {color:var(--tone)}
+.desk-cab .motor-tabs button[aria-pressed=true]::after {background:var(--tone)}
+.desk {padding:22px clamp(20px,2.45vw,40px) 32px;overflow-wrap:anywhere}
+.desk fieldset {border:0;min-width:0;padding:0;margin:0}
+.desk h2 {font-size:clamp(21px,1.95vw,30px);margin:18px 0 8px;line-height:1.4;letter-spacing:.025em}
+.desk h3 {font-size:14px;margin:12px 0}
+.desk p {margin:0 0 14px;line-height:1.8;color:#c7c8cf}
+.desk .admin-error {color:#ffb0a9;margin-top:14px}
+.desk label {font-size:13px;gap:8px;margin:14px 0}
+.desk textarea {line-height:1.7;resize:vertical}
+.desk :is(textarea,input:not([type=checkbox]),select) {padding:11px 13px;border-radius:10px;background:#0d1016b3;font-size:14px;font-weight:400}
+.desk :is(input,textarea,button,select):focus-visible {outline-color:var(--tone)}
+.desk-mode,.desk-row,.desk-tools,.desk-pills,.desk-steps,.desk-pics {display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.desk-mode,.desk-row {justify-content:space-between}
+.desk-mode {font-size:12px;color:var(--dim);margin-bottom:24px}
+.desk-mode button,.desk-output button,.desk .desk-back,.desk .desk-example,.desk-artwork a {color:var(--tone);font-size:13px;min-height:30px}
+.desk .desk-back {margin:16px auto 0;display:flex}
+.desk .desk-example {margin:-4px 0 8px}
+.desk-mode button:hover,.desk-output button:hover,.desk .desk-back:hover,.desk .desk-example:hover {color:white}
+.desk .motor-primary {margin-top:20px;background:linear-gradient(115deg,var(--tone),color-mix(in srgb,var(--tone) 62%,white));color:#10141a}
+.desk-steps {align-items:stretch;gap:6px;margin:0 0 26px}
+.desk-steps span {flex:1;font-size:12px;color:#a0a5b0;border-top:3px solid #30333c;padding-top:9px}
+.desk-steps .active {color:var(--tone);border-color:var(--tone)}
+.desk-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.desk-fields label {margin:6px 0}
+.desk-wide {grid-column:1/-1}
+.desk-pills button {padding:7px 14px;border-radius:24px;font-size:13px;background:#ffffff03;border:1px solid #ffffff20;color:#c6c8d2}
+.desk-pills button:is(:hover,[aria-pressed=true]) {background:var(--tint);color:var(--tone);border-color:rgba(var(--dial),.56)}
+.desk-question {padding:6px 0 12px}
+.desk-pics {margin:18px 0;gap:12px}
+.desk-pics figure {position:relative;flex:0 0 92px;margin:0}
+.desk-pics img {height:108px;width:100%;object-fit:contain;border-radius:9px;background:#0b0e14}
+.desk-pics button {position:absolute;right:3px;top:3px;padding:4px;background:#000a;border-radius:50%}
+.desk-pics .desk-upload {flex:1 1 185px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed rgba(var(--dial),.5);border-radius:13px;background:var(--tint);margin:0;min-height:142px;color:var(--tone);transition:.25s}
+.desk-pics .desk-upload:hover,.desk-upload:focus-within {border-color:var(--tone);background:rgba(var(--dial),.14)}
+.desk-upload input[type=file] {position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.desk-output {margin:16px 0;animation:motor-rise .28s both;scroll-margin-top:24px}
+.desk-output h2 {font-size:20px;margin:0}
+.desk-output article {border:1px solid #ffffff14;background:#ffffff04;padding:14px 18px;margin-top:12px;border-radius:12px}
+.desk-output h3 {font-size:16px;flex:1;margin:0;line-height:1.55}
+.desk-output b {font:600 13px Consolas,monospace;color:var(--tone);margin-right:12px}
+.desk-output article p {white-space:pre-wrap;margin:8px 0 0}
+.desk-output button {padding:3px}
+.desk-themes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.desk-themes button {display:grid;grid-template-columns:minmax(0,1fr);gap:5px;text-align:center;color:#dcdce5;line-height:1.4}
+.desk-themes button:hover {transform:translateY(-4px)}
+.desk-themes button[aria-pressed=true] {color:var(--tone)}
+.desk-themes button[aria-pressed=true] .desk-cover {box-shadow:0 0 0 2px #17181c,0 0 0 4px var(--tone)}
+.desk-cover {position:relative;display:block;width:calc(100% - 6px);aspect-ratio:1;border-radius:9px;margin:3px 3px 8px;background:url(/assets/images/wedding-poster-examples.jpg) left center / 300% auto no-repeat #352022}
+.desk-cover.T002 {background-position:center}
+.desk-cover.T003 {background-position:right center}
+.desk-cover.convoy {background:url(/assets/images/fleet-maybach.webp) center / cover}
+.desk-cover svg {position:absolute;right:6px;top:6px;background:var(--tone);border-radius:50%;padding:3px;color:black}
+.desk-proof {display:grid;gap:6px;text-align:center;padding:18px;background:linear-gradient(130deg,#49272a,#24191c);border:1px solid #fbdabc35;border-radius:10px;color:#ffe2c4;margin:14px 0}
+.desk-proof strong {font:500 24px var(--serif)}
+.desk-artwork img {width:100%;max-height:620px;object-fit:contain}
+.desk-artwork a {margin:14px auto;display:flex;align-items:center;gap:8px;justify-content:center}
+.desk-log {max-height:370px;overflow:auto;margin-block:22px;padding-right:6px}
+.desk-log p {margin-bottom:16px;padding:14px 18px;max-width:90%;width:fit-content;background:#ffffff08;border-radius:14px 14px 14px 2px;white-space:pre-wrap}
+.desk-log .mine {margin-left:auto;background:var(--tint);border-radius:14px 14px 2px 14px;color:#f1f0ea}
+.desk-daily .motor-composer {margin-top:16px}
+.desk .desk-wait {display:flex;align-items:center;gap:10px;margin:15px 0;color:var(--tone)}
+.desk-spin {animation:desk-spin .9s linear infinite}
+@keyframes desk-spin {to{transform:rotate(360deg)}}
+@media(max-width:840px){
+  .desk-cab .motor-side {position:relative;top:auto}
+  .desk-cab .motor-bio {min-width:0}
+}
+@media(max-width:600px){
+  .desk {padding:16px}
+  .desk-steps span {font-size:11px}
+  .desk-fields {grid-template-columns:minmax(0,1fr)}
+  .desk-mode {gap:3px;margin-bottom:14px}
+  .desk-themes {grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .desk-pills {gap:6px}
+  .desk-pills button {padding:8px 11px}
+  .desk .motor-primary {padding-inline:12px}
+  .desk-cab .motor-side h1 {margin-top:16px}
+  .desk :is(textarea,input:not([type=checkbox]),select) {font-size:16px}
+  .desk-output article {padding:10px 12px}
+}
+@media print {
+  body:has(.desk-print) :is(.skip,.motor-nav,.motor-side,.motor-tabs,.desk-mode,.desk-steps,.desk-back,.desk-tools,.desk-output button,.desk-wait,.admin-error) {display:none!important}
+  body:has(.desk-print) :is(#app,main,.fleet-admin,.motor,.motor-cab,.motor-console,.desk,fieldset,.desk-print) {display:block!important;overflow:visible!important;margin:0!important;padding:0!important;min-height:0!important;width:100%!important;max-width:none!important;animation:none!important;border:0!important}
+  body:has(.desk-print),body:has(.desk-print) * {background:white!important;color:#151515!important;box-shadow:none!important;color-scheme:light}
+  body:has(.desk-print) .motor::before {display:none}
+  .desk-print article {break-inside:avoid;border:0;border-top:1px solid #aaa;border-radius:0;padding:7px 0;margin-top:8px}
+  .desk-print article p {font:10pt/1.45 sans-serif;margin-top:3px}
+  .desk-print h3 {font-size:11pt}
+}

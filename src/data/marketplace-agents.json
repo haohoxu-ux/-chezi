@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "sales-advisor",
+    "name": "客户销售诊断师",
+    "en": "Sales Advisor",
+    "category": "销售转化",
+    "intro": "客户更看重排场，还是性价比？结合客户授权分享的头像、朋友圈和聊天内容，我帮你梳理偏好和顾虑，给出下一句怎么回、下一步怎么谈的建议。"
+  },
+  {
+    "slug": "poster-designer",
+    "name": "婚车海报设计师",
+    "en": "Poster Designer",
+    "category": "婚车设计",
+    "intro": "用两位新人的名字，定制一张专属婚车海报。也可以用一张合照或两张单人照，把两人的幸福瞬间做成婚礼邀请函或朋友圈官宣海报。"
+  },
+  {
+    "slug": "copywriter",
+    "name": "人设塑造",
+    "en": "Personal Branding",
+    "category": "营销推广",
+    "intro": "同样是带车队，新人为什么记住你？从你的经历、性格和做事原则里，找出三个适合出镜的人设，比较各自的优势和风险，选出最像你的那一个。"
+  },
+  {
+    "slug": "daily-publisher",
+    "name": "日更神器",
+    "en": "Daily Content Planner",
+    "category": "营销推广",
+    "intro": "今天没想好发什么？随口聊聊接亲路上的小插曲，或是客户问过的一句话。我帮你挑出有意思的细节，整理成今天就能拍的短视频故事。"
+  },
+  {
+    "slug": "video-director",
+    "name": "AI短视频导演",
+    "en": "Video Director",
+    "category": "营销推广",
+    "intro": "把口播稿交给我，我帮你逐句拆成分镜。手机架在哪儿、哪句话看镜头说、什么时候切到婚车特写，照着拍就行。"
+  },
+  {
+    "slug": "topic-generator",
+    "name": "AI选题生成",
+    "en": "Topic Generator",
+    "category": "营销推广",
+    "intro": "新人选婚车时，最想弄明白什么？告诉我你想吸引哪类客户，我从预算、车型搭配和接亲流程里挑出一组选题，每条都配好标题和切入角度。"
+  }
+]

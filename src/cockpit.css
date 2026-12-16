@@ -1,0 +1,308 @@
+/* Shared surfaces for the fleet console. Keep the key gallery independent. */
+.fleet-admin:is(.admin-shell,.admin-auth){
+  --admin-bg:#090d14;--admin-paper:#121924;--admin-surface:#1b2533;--admin-hover:#233246;
+  --admin-ink:#f2f5fc;--admin-muted:#9daec3;--admin-accent:#f4c789;--admin-gold-surface:#372b204d;
+  --admin-border:#ffffff16;--admin-success:#6bddbd;--edge-light:#ffffff0d;
+  background:radial-gradient(ellipse at 78% 0,#19253566,transparent 740px),var(--admin-bg);
+  font-variant-numeric:tabular-nums
+}
+.admin-shell :is(button,a,input,textarea,select),.admin-auth button{transition:color .2s,background-color .2s,border-color .2s,transform .2s,box-shadow .2s}
+.admin-shell button:active:not(:disabled){transform:scale(.98)}
+.admin-shell :is(input:not([type=checkbox]),select,textarea),.admin-auth input[type=password]{background:#0b111a;border-color:#2d394b;border-radius:9px;padding:11px 12px}
+.admin-shell :is(input,select,textarea):focus-visible,.admin-auth input:focus-visible{outline:0;border-color:var(--admin-accent);box-shadow:0 0 0 3px #f4c78920}
+.admin-shell .admin-box,.admin-shell .ops-card,.admin-auth .admin-login{background:linear-gradient(125deg,#151d29,#101620 86%);border-radius:16px;box-shadow:inset 0 1px var(--edge-light),0 9px 24px #03070e25}
+.admin-shell .admin-box>h2:first-child{margin-top:0}
+.admin-shell .admin-box label{font-size:13px;gap:8px}
+.admin-shell .admin-box .admin-form-grid{gap:8px 18px}
+.admin-shell .admin-help{line-height:1.8;font-size:13px}
+.admin-shell .admin-record{background:#0e141f;padding:15px}
+.admin-shell .admin-record[open]{border-color:#eac48a4d}
+.admin-shell .admin-secondary{background:#ffffff07}
+.admin-shell .admin-secondary:hover:enabled{border-color:#b5c8e05c;background:#ffffff12}
+.admin-shell .admin-status,.admin-shell .ops-count{background:#f6bf6920}
+.admin-shell .admin-status[data-status=已联系]{background:#62dbaf19}
+.admin-shell .admin-plans tr{transition:background-color .2s}
+.admin-shell .admin-plans td{padding-block:14px}
+.admin-shell .admin-plans td>button{border:0;color:var(--admin-accent);background:#f9c87c12}
+.admin-shell .admin-plans .admin-table-scroll{border-radius:10px}
+.admin-auth{display:grid;place-items:center;isolation:isolate;position:relative}
+.admin-auth::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,#050914cf,#070d16a6),url(/assets/images/agent-cockpit.webp) center/cover}
+.admin-auth .admin-login{margin:28px auto;width:min(410px,92%);padding:clamp(22px,4vw,42px);background:#10151fee;border-color:#f6ce962e;backdrop-filter:blur(18px)}
+.admin-login button{width:100%;margin-top:18px;min-height:44px}
+.admin-shell .admin-sidebar{padding:26px 15px 20px;background:linear-gradient(175deg,#141c28,#0c111a 59%);gap:36px}
+.admin-sidebar .admin-brand{margin-inline:6px;gap:12px}
+.admin-brand strong{font-size:18px;letter-spacing:.04em}
+.admin-brand .admin-brand-mark{background:linear-gradient(140deg,#f9d8a1,#bb7e43);color:#372417;box-shadow:0 4px 19px #d6965424;border:1px solid #ffd899;font-size:23px}
+.admin-brand small{margin-top:2px;letter-spacing:.14em}
+.admin-nav{gap:29px}
+.admin-nav-group{gap:6px}
+.admin-shell .admin-nav-group>span{color:#8394aa;font-size:11px;letter-spacing:.13em;padding:0 14px 6px}
+.admin-shell .admin-nav button,.admin-shell button.rail-toggle,.admin-shell .nav-toggle{color:#b4c0d0;gap:12px;min-height:44px;border-radius:10px;position:relative;background:none;border:1px solid transparent}
+.admin-shell .admin-nav button[aria-current]{color:#ffda9f;background:linear-gradient(110deg,#d4985230,#be81470c);border-color:#f3bc7230}
+.admin-shell .admin-nav button[aria-current]::before{content:"";position:absolute;left:-1px;top:26%;height:48%;width:3px;border-radius:6px;background:#f6c080;box-shadow:0 0 12px #ffba69}
+.admin-shell .admin-nav button:hover:enabled,.admin-shell .rail-toggle:hover{background-color:#ffffff08;color:#fff}
+.admin-shell .admin-nav button:hover:enabled svg{transform:translateX(2px)}
+.admin-nav svg{transition:transform .22s}
+.admin-shell button.rail-toggle{margin-top:auto;justify-content:start;color:#8798ab;border-top-color:var(--admin-border);border-radius:0;font-size:13px;padding-top:18px}
+.admin-shell button.nav-toggle{display:none}
+.admin-workspace{padding:0 clamp(20px,2.6vw,52px) 52px;min-width:0}
+.admin-shell .admin-top{isolation:isolate;position:relative;min-height:122px;padding:20px 0;margin:0 0 20px;border:0}
+.admin-top::before{z-index:-1;position:absolute;content:"";inset:0 0 -25px 0;background:linear-gradient(90deg,#0a0e16 0%,transparent 46%,#080c13a6),url(/assets/images/agent-cockpit.webp) center 39% / cover;opacity:.82;mask-image:linear-gradient(black 15%,transparent 99%);border-radius:0 0 32px 32px}
+.admin-top h1{font-size:clamp(24px,2.3vw,36px);letter-spacing:.045em;margin:8px 0 0;text-shadow:0 4px 18px #000}
+.console-kicker,.console-links,.console-links a,.ops-timestamp,.ops-value,.garage-done{display:flex;align-items:center;gap:8px}
+.console-kicker{font:600 10px/1.4 Arial;letter-spacing:.18em;color:#e7bc86}
+.admin-top .console-links :is(a,button){border-radius:10px;color:#dfe6ee;background:#0a0e16ad;font-size:13px;padding:9px 12px;border:1px solid #ffffff24;min-height:39px;backdrop-filter:blur(10px)}
+.admin-top .console-links .brief-shortcut{color:#f5cd93;border-color:#f5cd934a;background:#2d2018ad}
+.admin-top .console-links :is(a,button):hover{color:white;border-color:#d7ab73aa;transform:translateY(-2px)}
+@media(min-width:861px){
+  .fleet-admin.rail-mini{grid-template-columns:82px minmax(0,1fr)}
+  .rail-mini :is(.admin-nav-group>span,.admin-nav button span,.admin-brand>div,.rail-toggle span){display:none}
+  .rail-mini .admin-sidebar :is(.admin-brand,button){justify-content:center;padding-inline:0}
+  .rail-mini .admin-brand{margin:0}
+}
+/* Business dashboard */
+.ops-heading{margin-top:-15px;margin-bottom:16px}
+.ops-timestamp{color:#aab8cc;font-size:13px}
+.ops-timestamp i,.garage-meta small::before{display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor}
+.ops-timestamp i{color:#64e1bf;box-shadow:0 0 10px #53daaa80}
+.ops-controls{gap:8px}
+.ops-controls .admin-secondary,.ops-periods button{font-size:13px}
+.ops-periods{background:#0a1019;border-radius:11px}
+.admin-shell .ops-periods button[aria-pressed=true]{background:#f4c789;color:#21180d;box-shadow:0 1px 8px #e1974927}
+.ops-value{justify-content:space-between;gap:5px}
+.admin-shell .ops-metric{padding:18px;gap:11px;position:relative;overflow:hidden;transition:transform .24s,border-color .25s,box-shadow .25s}
+.admin-shell .ops-metric::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(130deg,var(--signal),transparent 75%);opacity:.045}
+.admin-shell .ops-metric[aria-pressed=true]{border-color:color-mix(in srgb,var(--signal) 64%,transparent);box-shadow:0 6px 24px #0002,inset 0 1px 0 var(--signal)}
+.admin-shell .ops-metric[aria-pressed=true]::before{opacity:.14}
+.admin-shell .ops-metric:hover{transform:translateY(-3px);border-color:var(--signal)}
+.ops-metric-arrow{transition:transform .2s;color:var(--signal)}
+.ops-metric:hover .ops-metric-arrow{transform:translate(2px,-2px)}
+.ops-icon{color:var(--signal);background:color-mix(in srgb,var(--signal) 13%,transparent);border-radius:10px}
+.ops-number{letter-spacing:-.04em;font:650 clamp(28px,2.9vw,42px)/1.15 'Segoe UI',Arial,sans-serif}
+.ops-number small{letter-spacing:0}
+.ops-metric .ops-hint{line-height:1.4}
+.ops-grid .ops-card,.admin-shell .ops-brief{padding:20px}
+.ops-card-head h3{letter-spacing:.02em;font-size:17px}
+.ops-trend{display:flex;flex-direction:column}
+.metric-plot{position:relative;color:var(--signal);flex:1;min-height:230px;margin:14px 0 16px 31px}
+.metric-plot.plot-mini{flex:0 1 43%;height:38px;min-height:0;margin:0;min-width:0}
+.plot-area{position:absolute;inset:0 0 26px}
+.plot-mini .plot-area{inset:0}
+.plot-area svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plot-area path[stroke]{filter:drop-shadow(0 2px 4px currentColor)}
+.plot-tick{position:absolute;left:0;width:100%;height:1px;border-top:1px dashed #ffffff17;color:var(--admin-muted);font:11px/1 'Segoe UI',sans-serif}
+.plot-tick span{position:absolute;right:calc(100% + 8px);transform:translateY(-60%)}
+.ops-trend .plot-point{position:absolute;top:0;height:100%;padding:0;background:none;border:0;color:inherit}
+.plot-point small{position:absolute;top:calc(100% + 4px);font:11px/1.4 'Segoe UI',sans-serif;white-space:nowrap}
+.plot-point i,.plot-tip{position:absolute;left:50%;background:var(--signal);transform:translate(-50%,-50%);border-radius:50%;width:6px;height:6px}
+.plot-tip{width:4px;height:4px}
+.plot-point[aria-pressed=true]::before{content:"";position:absolute;inset:0 auto 0 50%;width:1px;background:linear-gradient(transparent,currentColor);opacity:.5}
+.plot-point[aria-pressed=true] i{width:11px;height:11px;border:2px solid #fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--signal) 20%,transparent),0 0 14px var(--signal)}
+.plot-point[aria-pressed=true] small{color:var(--signal)}
+.plot-readout{position:absolute;bottom:calc(100% + 14px);right:0;text-align:right;pointer-events:none}
+.plot-readout span{font-size:12px;color:var(--admin-muted)}
+.plot-readout strong{display:block;font-size:17px}
+.ops-share{display:flex;overflow:hidden;border-radius:9px;background:#ffffff0a;gap:2px;height:5px}
+.ops-source{border:0;padding-top:0;margin:10px 0 0;gap:8px 16px}
+.ops-source span:before{content:"";display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%}
+.ops-share i:first-child,.ops-source span:first-child:before{background:#f4c789}
+.ops-share i:last-child,.ops-source span:nth-child(2):before{background:#8ba9f7}
+.ops-tasks li:last-child{border-bottom:0}
+.ops-tasks .ops-task-status{padding:3px 7px;background:#f9bd6e12;border-radius:6px}
+.ops-tasks [data-status=待核档]{color:#98bcff;background:#98bcff14}
+.ops-tasks button svg{color:#8291a6;transition:transform .18s}
+.ops-tasks button:hover svg{color:var(--admin-accent);transform:translateX(3px)}
+.ops-model-list li{grid-template-columns:49px minmax(0,1fr) auto;gap:10px;padding:7px 0;font-size:13px}
+.ops-model-list img,.ops-model-placeholder{width:49px;height:38px;border-radius:7px}
+.ops-model-list i{background:linear-gradient(90deg,#966444,#f9ce91);height:4px;margin-top:7px}
+.ops-model-columns>div+div i{background:linear-gradient(90deg,#466795,#8bbdf7)}
+.ops-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:18px}
+.ops-week>div{display:grid;gap:6px;justify-items:center;padding:7px 0;border-radius:9px;background:#fff1;background:#ffffff05;color:#c2cede}
+.ops-week .intent{color:var(--admin-accent);background:#e5ac6717}
+.ops-week i{width:5px;height:5px;border-radius:50%}
+.ops-week .intent i{background:currentColor;box-shadow:0 0 9px currentColor}
+.admin-shell .ops-brief{background:linear-gradient(115deg,#241f20,#131923 55%,#151f2e);border-color:#ecbf8040}
+@media(prefers-reduced-motion:no-preference){
+ .admin-workspace>:is(section,form),.metric-plot:not(.plot-mini) svg,.admin-vehicle-row>details[open] .admin-vehicle-fields{animation:console-in .32s ease both}
+ @keyframes console-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+}
+
+/* Vehicle catalog and quote settings */
+.garage{margin-top:-8px}
+.garage-dock{position:sticky;top:0;z-index:6;margin:-10px -5px 8px;padding:10px 5px;background:#0b1019e8;backdrop-filter:blur(22px);border-bottom:1px solid var(--admin-border)}
+.garage-tools,.garage-search,.garage-tabs,.garage-roles,.garage h3,.garage label.quick-rate{display:flex;align-items:center;gap:10px}
+.garage-tools,.garage-search{justify-content:space-between}
+.garage-tabs,.garage-roles{gap:4px}
+.garage-tabs button,.garage-roles button{color:var(--admin-muted);background:none;border:1px solid transparent;font-size:14px;padding:10px 15px}
+.garage-tabs button:hover,.garage-roles button:hover{color:white;background:#ffffff08}
+.garage-tabs button[aria-pressed=true],.garage-roles button[aria-pressed=true]{background:#ffc77715;border-color:#ffc77730;color:var(--admin-accent)}
+.garage-tabs button i{width:5px;height:5px;background:#edb778;border-radius:50%}
+.garage .garage-save{padding:10px 18px;background:linear-gradient(110deg,#e6b174,#fcd9a5);border:0;min-height:42px}
+.garage .garage-save:enabled:hover{box-shadow:0 5px 18px #eab67333;transform:translateY(-1px)}
+.garage-changed,.garage-done{margin-top:9px;color:var(--admin-accent);font-size:13px}
+.garage-done{color:var(--admin-success)}
+.garage-search{padding:10px 0 2px}
+.garage-search label{position:relative;flex:0 1 360px;align-items:center;margin:0}
+.garage-search input[type=search]{padding-left:40px;background:#151d29}
+.garage-search svg{position:absolute;left:13px;color:var(--admin-muted)}
+.garage-search small{font-size:13px;flex-shrink:0}
+.garage-roles{display:none}
+.garage .admin-vehicle-column{container-type:inline-size;background:linear-gradient(160deg,#151d29,#101620 75%);padding:14px;border-radius:16px;--group:#f7c17a}
+.garage .admin-vehicle-column+section{--group:#8abaff}
+.garage .admin-vehicle-column header{margin-bottom:15px}
+.garage .admin-vehicle-column header h3{gap:7px;font-size:17px}
+.admin-vehicle-column header h3 svg{color:var(--group)}
+.admin-vehicle-column header .admin-secondary{color:var(--group);font-size:13px;padding:8px 12px}
+.garage .admin-vehicle-row{background:#0c121c99;border-radius:11px;transition:background-color .2s,border-color .22s;scroll-margin-top:118px}
+.garage .admin-vehicle-row:hover{border-color:#ffffff38}
+.garage .admin-vehicle-row:has(>details[open]),.garage .admin-vehicle-row:focus-within{border-color:color-mix(in srgb,var(--group) 55%,transparent);background:#182130}
+.garage .admin-vehicle-row>details>summary{grid-template-columns:68px minmax(0,1fr) 14px;align-items:center;gap:12px;padding:11px 180px 11px 36px;min-height:78px;border-radius:10px}
+.garage .garage-thumb{width:68px;height:52px;object-fit:contain;background:#080d15;border-radius:7px}
+.garage-meta{display:grid;gap:4px;line-height:1.5}
+.garage-meta .admin-vehicle-name{font-size:14px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.garage .garage-meta small{font-size:11px;color:#e8b677}
+.garage-meta small:before{content:"";margin:0 6px 1px 0}
+.garage .garage-meta [data-state=已核准]{color:var(--admin-success)}
+.garage .garage-meta [data-state=下架]{color:#a5afbf}
+.garage-chevron{color:var(--admin-muted);transition:transform .24s}
+.garage details[open] .garage-chevron{transform:rotate(180deg)}
+.garage .admin-vehicle-grip{height:78px;color:#67768b}
+.garage .admin-vehicle-grip:hover{color:var(--group)}
+.garage label.quick-rate{position:absolute;right:83px;top:19px;width:88px;height:40px;margin:0;gap:0;color:var(--group);font-size:15px}
+.quick-rate span{position:absolute;left:8px;pointer-events:none}
+.garage .quick-rate input[type=number]{appearance:textfield;background:#ffffff04;border-color:#ffffff12;border-radius:8px;padding:7px 4px 7px 22px;width:100%;font-weight:640}
+.garage .quick-rate input:hover{border-color:#ffffff36}
+.quick-rate input::-webkit-inner-spin-button,.quick-rate input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.garage .admin-vehicle-moves{top:22px;gap:2px}
+.garage .admin-vehicle-moves button{background:transparent;color:#c6d1e0;border-color:transparent;width:32px;height:34px}
+.garage .admin-vehicle-moves button:hover:enabled{color:var(--group);background:#ffffff0c}
+.garage .admin-vehicle-moves button:disabled{opacity:.22}
+.garage .admin-vehicle-fields{margin:0 14px 15px;padding-top:8px}
+.garage .admin-vehicle-fields label{font-size:13px}
+.garage .admin-vehicle-fields :is(input:not([type=checkbox]),select){max-width:100%;padding:9px;font-size:14px}
+.garage .admin-vehicle-fields img{width:100%;max-width:none;background:#0c111a;max-height:190px;margin:10px 0}
+.garage .garage-units{margin:12px 0}
+.garage .garage-units summary{display:list-item;list-style:revert;padding:10px 4px;min-height:0;color:var(--group)}
+.garage button.remove-model{color:#ffaba4;font-size:12px}
+.garage .admin-vehicle-row.vehicle-invalid{border-color:#fb948e}
+.garage .calendar-settings{margin:0;padding:0;border:0}
+.garage .calendar-settings h2{margin-top:0}
+.garage .wedding-calendar{max-width:none;padding:20px;background:#0b111a}
+.garage .wedding-calendar .calendar-day{min-height:55px}
+.garage .garage-distance,.garage .garage-dates{margin-top:18px}
+.garage .distance-preview{padding:20px;margin:20px 0;border-color:#eabd8444;background:linear-gradient(115deg,#30282255,#0b111b)}
+@container (max-width:424px){
+ .garage .admin-vehicle-row>details>summary{padding-left:28px;padding-right:132px;grid-template-columns:48px minmax(0,1fr);gap:8px}
+ .garage .admin-vehicle-grip{width:25px}
+ .garage .garage-thumb{width:48px;height:45px}
+ .garage .garage-chevron{display:none}
+ .garage .admin-vehicle-moves{flex-direction:column;top:3px;right:4px}
+ .garage label.quick-rate{right:41px;width:84px}
+ .garage-meta .admin-vehicle-name{font-size:13px}
+}
+@container (max-width:315px){
+ .garage .admin-vehicle-row>details>summary{grid-template-columns:minmax(0,1fr);padding-right:118px}
+ .garage summary>:is(img,svg){display:none}
+ .garage label.quick-rate{width:73px;font-size:13px}
+}
+@media(max-width:1110px){
+ .admin-shell .ops-metric{padding:13px;gap:8px}
+ .ops-grid,.ops-metrics{gap:10px}
+ .ops-grid .ops-card{padding:15px}
+ .garage-tabs button,.garage .garage-save{padding:10px;font-size:13px}
+ .garage .admin-vehicle-column{padding:10px}
+ .admin-vehicle-columns{gap:10px}
+}
+@media(max-width:860px){
+ .admin-shell .admin-sidebar{height:auto;flex-direction:row;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px}
+ .admin-shell .admin-brand{margin-inline:0}
+ .admin-shell button.rail-toggle,.admin-sidebar:not(.nav-open) .admin-nav{display:none}
+ .admin-shell button.nav-toggle{display:flex;border-color:var(--admin-border);min-height:38px;padding:9px}
+ .admin-shell .admin-nav{width:100%;gap:6px}
+ .admin-shell .admin-nav-group{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .admin-shell .admin-nav button{gap:8px;font-size:13px}
+ .admin-shell .admin-top{min-height:95px;margin-bottom:14px}
+ .admin-shell .admin-workspace{padding-inline:16px}
+ .admin-top .console-links :is(a,button){padding:9px}
+ .admin-top .console-links :is(a,button) span{display:none}
+ .admin-shell .ops-heading{margin-top:0}
+ .admin-shell .admin-plans .admin-plan-filter{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .admin-shell .ops-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .garage .role-hidden{display:none}
+ .garage-roles{display:flex;background:#111822;border-radius:10px;padding:3px;margin-top:12px}
+ .garage-roles button{flex:1;font-size:13px;padding:8px}
+ .garage-dock{margin-inline:-10px;padding-inline:10px}
+ .garage-search{flex-wrap:wrap;gap:7px}
+ .garage-search label{flex:1 1 100%}
+ .garage-search small{font-size:12px}
+ .garage-tools{flex-wrap:wrap;gap:8px}
+ .garage-tabs{flex:1;justify-content:space-between}
+ .garage-tabs button{flex:1;white-space:nowrap;padding:9px 7px}
+ .admin-vehicle-columns{margin-top:10px}
+ .ops-grid{grid-template-columns:minmax(0,1fr)}
+ .ops-model-columns{gap:12px}
+}
+@media(max-width:650px){
+ .admin-shell .admin-workspace{padding-inline:13px}
+ .admin-top .console-links{gap:5px}
+ .console-kicker{font-size:8px;letter-spacing:.1em}
+ .admin-shell .admin-top{min-height:86px;padding:15px 0}
+ .admin-shell .admin-top h1{font-size:21px;letter-spacing:.015em}
+ .admin-top .console-links :is(a,button){font-size:12px;gap:5px;padding:8px}
+ .admin-shell .ops-heading{gap:10px}
+ .ops-controls{width:100%;justify-content:space-between;gap:4px}
+ .ops-controls .admin-secondary{padding-inline:9px}
+ .admin-shell .ops-periods{flex:1}
+ .admin-shell .ops-periods button{flex:1;padding:6px 3px;font-size:12px}
+ .ops-timestamp{font-size:12px}
+ .ops-metric .ops-hint{display:none}
+ .ops-metric .ops-number{font-size:28px}
+ .ops-metric .plot-mini{height:28px}
+ .metric-plot:not(.plot-mini){min-height:190px}
+ .ops-metric-label{font-size:13px}
+ .ops-source{gap:6px 10px}
+ .ops-card-head h3{font-size:16px}
+ .ops-model-columns{grid-template-columns:1fr}
+ .admin-shell .admin-plans .admin-plan-filter button{justify-self:stretch}
+ .garage .garage-save{width:100%;min-height:38px;padding:8px}
+ .garage-tabs{flex-basis:100%}
+ .garage-tabs button{padding-inline:4px;font-size:12px}
+ .garage .wedding-calendar,.garage .distance-preview{padding:8px}
+ .garage .wedding-calendar .calendar-day{min-height:43px}
+ .garage .admin-box{padding:13px}
+ .garage .calendar-settings .admin-form-grid,.garage .garage-distance .admin-form-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:380px){
+ .garage-tabs button svg,.console-kicker svg,.admin-top .brief-shortcut svg{display:none}
+ .admin-top .console-links :is(a,button){padding:6px}
+ .admin-shell .admin-top h1{font-size:19px}
+ .admin-shell .ops-metric{padding:10px}
+ .ops-value{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+ .admin-shell *{animation:none!important;transition:none!important}
+}
+
+
+.garage fieldset{min-width:0;margin-inline:0}
+.garage-list{border:none;margin:0;padding:0}
+.garage .admin-vehicle-fields label{align-content:start}
+.garage .admin-vehicle-fields .model-upload{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;padding:13px;border-radius:10px;border:1px dashed #55657c;background:#0c111a}
+.garage .model-upload:hover,.garage .model-upload:focus-within{border-color:var(--group)}
+.garage .model-upload img{margin:0;border-radius:6px}
+.garage .model-upload span{color:var(--group);display:flex;align-items:center;gap:8px}
+.garage .model-upload input{position:absolute;inset:0;opacity:0;cursor:pointer;height:100%}
+.garage .garage-units summary::before{content:'＋';margin-right:6px}
+.garage .garage-units[open] summary::before{content:'－'}
+.garage .garage-units summary{list-style:none}
+.garage .admin-vehicle-fields input{scroll-margin-top:150px}
+.admin-shell .ops-brief{scroll-margin-top:24px}
+@media(max-width:650px){
+ .admin-shell .ops-metric:has(.ops-hint[data-partial=true]) .ops-hint{display:block;font-size:10px}
+ .ops-brief-head{flex-wrap:wrap}
+ .admin-shell .ops-card-head p{font-size:11px}
+ .ops-metric{align-content:center}
+}
+

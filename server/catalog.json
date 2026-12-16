@@ -1,0 +1,217 @@
+{
+  "vehicles": [
+    {
+      "id": "s450-head",
+      "name": "奔驰迈巴赫",
+      "role": "头车",
+      "price": 600,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/images/fleet-maybach.webp",
+      "caption": "奔驰迈巴赫实拍"
+    },
+    {
+      "id": "head-1a768jj",
+      "name": "奔驰GLC",
+      "role": "头车",
+      "price": 800,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/e1d2cf7edb6e72f23971abe79d97b630b00e59d37cf698a92e6c7aecea38b11d.jpg",
+      "caption": "奔驰GLC实拍"
+    },
+    {
+      "id": "head-eabbc4",
+      "name": "奔驰E300",
+      "role": "头车",
+      "price": 500,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/3aee8ac0261eacc546145d75d7bf8aa0f81fad2d820ecfdf7f329b3dd2eb6d90.jpg",
+      "caption": "奔驰E300实拍"
+    },
+    {
+      "id": "range-head",
+      "name": "路虎揽胜实拍",
+      "role": "头车",
+      "price": 800,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/22f2ec0cf9f458c59721a151a53881a11c12d77dceec42d3fd1692a8ab6dde0f.png",
+      "caption": "迎亲现场参考图"
+    },
+    {
+      "id": "head-14gqewz",
+      "name": "奔驰大G",
+      "role": "头车",
+      "price": 2200,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/eb4c0ceb553f9456199bd53002151126347e611f9d2eab0093bcdd5936d54f7f.jpg",
+      "caption": "奔驰大G实拍"
+    },
+    {
+      "id": "h9-head",
+      "name": "红旗 H9",
+      "role": "头车",
+      "price": 600,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/b7f3d5f13b4507ba61f2ac219d555591e32a84ba6630209098aba829cf7deb91.jpg",
+      "caption": "红旗车队实拍"
+    },
+    {
+      "id": "head-oa631x",
+      "name": "红旗国礼",
+      "role": "头车",
+      "price": 15000,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/a747466495325f37d9c094e109ed15255d813df967b91dcaea14193a1c0dd97c.jpg",
+      "caption": "红旗国礼实拍"
+    },
+    {
+      "id": "lsls-ch1",
+      "name": "劳斯莱斯头车实拍",
+      "role": "头车",
+      "price": 3500,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/6da7b0ba9cc0d95b54b5ddbdc63a885cff313623d293a8b065be4ddd9d778481.png",
+      "caption": "实拍"
+    },
+    {
+      "id": "head-1rfz2of",
+      "name": "保时捷",
+      "role": "头车",
+      "price": 1500,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/86e3370bcf930af909991358cf49a1071b47316b93c5eff220e5e03812dbe661.jpg",
+      "caption": "保时捷实拍"
+    },
+    {
+      "id": "a6-town",
+      "name": "奥迪 A6 C8",
+      "role": "头车",
+      "price": 450,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/7dec3fc8e569efa32b48ee31c8601282792dbcb97f1177c8ac254b547567b244.jpg",
+      "caption": "奥迪 A6实拍"
+    },
+    {
+      "id": "head-16ce80m",
+      "name": "宝马X5",
+      "role": "头车",
+      "price": 1000,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/ac339d460b1f592ac51a42f705cf214a9e97fe53286d165df7e097b09b8ba768.jpg",
+      "caption": "宝马X5实拍"
+    },
+    {
+      "id": "tail-1ae28xb",
+      "name": "奔驰E300",
+      "role": "跟车",
+      "price": 350,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/3aee8ac0261eacc546145d75d7bf8aa0f81fad2d820ecfdf7f329b3dd2eb6d90.jpg",
+      "caption": "奔驰E300实拍"
+    },
+    {
+      "id": "tail-vnb8i4",
+      "name": "红旗H5",
+      "role": "跟车",
+      "price": 300,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/5b714720b44754fc95e63068b5f7ec6c22c1da99fd9452b81913d23125037c7a.jpg",
+      "caption": "红旗H5实拍"
+    },
+    {
+      "id": "tail-17vwa5f",
+      "name": "红旗SH5",
+      "role": "跟车",
+      "price": 300,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/a8e04bb7a64d87ec4e3eed302c1bbe334cfe671c48cf379200f3653f4115cb57.png",
+      "caption": "红旗SH5实拍"
+    },
+    {
+      "id": "tail-jpkgc4",
+      "name": "宝马5系",
+      "role": "跟车",
+      "price": 300,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/0a7c43b00be594895535a94b8d678a1ccf047d58cfed22f30535e395bfce1963.jpg",
+      "caption": "宝马5系实拍"
+    },
+    {
+      "id": "tail-1ay9vv5",
+      "name": "奥迪A6",
+      "role": "跟车",
+      "price": 300,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/7dec3fc8e569efa32b48ee31c8601282792dbcb97f1177c8ac254b547567b244.jpg",
+      "caption": "奥迪A6实拍"
+    },
+    {
+      "id": "tail-2fxuf2",
+      "name": "黑色轿车",
+      "role": "跟车",
+      "price": 120,
+      "unitPrices": [],
+      "status": "已核准",
+      "region": "全部",
+      "image": "/assets/catalog/ff266c5d9e74e32224377880101f16c03404a99163be457480b71c4daa10d7ee.jpg",
+      "caption": "黑色轿车实拍"
+    }
+  ],
+  "dates": {},
+  "routes": {
+    "乡镇": {
+      "unit": "整单",
+      "value": null,
+      "approved": false
+    },
+    "山路": {
+      "unit": "每台",
+      "value": null,
+      "approved": false
+    },
+    "高速": {
+      "unit": "整单",
+      "value": null,
+      "approved": false
+    }
+  },
+  "distanceFees": {
+    "over30": 2,
+    "over50": 50
+  },
+  "dateFees": {
+    "popular": 30,
+    "special": 50
+  }
+}
